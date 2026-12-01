@@ -20,4 +20,4 @@ Bleu foncé #111184, d’après la référence fournie. Blanc comme deuxième co
 
 ## Evidence on Hand
 
-Coordonnées, tarifs, stock et conditions commerciales à confirmer. Les photographies synthétiques sont signalées comme illustrations.
+Adresse fournie : Chau. de Helmet 239, 1030 Schaerbeek. Tarifs, stock et conditions commerciales à confirmer. Les photographies synthétiques sont signalées comme illustrations.
