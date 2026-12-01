@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T15:45:12Z",
+  "title": "Design System: Reprise Mobile",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Bleu atelier",
+        "tonalRamp": [
+          "oklch(15% 0.178 268.6)",
+          "oklch(25% 0.178 268.6)",
+          "oklch(37% 0.178 268.6)",
+          "oklch(49% 0.178 268.6)",
+          "oklch(61% 0.178 268.6)",
+          "oklch(73% 0.178 268.6)",
+          "oklch(85% 0.178 268.6)",
+          "oklch(95% 0.178 268.6)"
+        ]
+      },
+      "blue-hover": {
+        "role": "primary",
+        "displayName": "Bleu de survol",
+        "tonalRamp": [
+          "oklch(15% 0.193 272.4)",
+          "oklch(25% 0.193 272.4)",
+          "oklch(37% 0.193 272.4)",
+          "oklch(49% 0.193 272.4)",
+          "oklch(61% 0.193 272.4)",
+          "oklch(73% 0.193 272.4)",
+          "oklch(85% 0.193 272.4)",
+          "oklch(95% 0.193 272.4)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papier blanc",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(25% 0.000 0.0)",
+          "oklch(37% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(73% 0.000 0.0)",
+          "oklch(85% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Encre",
+        "tonalRamp": [
+          "oklch(15% 0.064 284.0)",
+          "oklch(25% 0.064 284.0)",
+          "oklch(37% 0.064 284.0)",
+          "oklch(49% 0.064 284.0)",
+          "oklch(61% 0.064 284.0)",
+          "oklch(73% 0.064 284.0)",
+          "oklch(85% 0.064 284.0)",
+          "oklch(95% 0.064 284.0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Encre douce",
+        "tonalRamp": [
+          "oklch(15% 0.051 290.0)",
+          "oklch(25% 0.051 290.0)",
+          "oklch(37% 0.051 290.0)",
+          "oklch(49% 0.051 290.0)",
+          "oklch(61% 0.051 290.0)",
+          "oklch(73% 0.051 290.0)",
+          "oklch(85% 0.051 290.0)",
+          "oklch(95% 0.051 290.0)"
+        ]
+      },
+      "lavender": {
+        "role": "neutral",
+        "displayName": "Lavande claire",
+        "tonalRamp": [
+          "oklch(15% 0.024 291.0)",
+          "oklch(25% 0.024 291.0)",
+          "oklch(37% 0.024 291.0)",
+          "oklch(49% 0.024 291.0)",
+          "oklch(61% 0.024 291.0)",
+          "oklch(73% 0.024 291.0)",
+          "oklch(85% 0.024 291.0)",
+          "oklch(95% 0.024 291.0)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Lavande vive",
+        "tonalRamp": [
+          "oklch(15% 0.059 288.3)",
+          "oklch(25% 0.059 288.3)",
+          "oklch(37% 0.059 288.3)",
+          "oklch(49% 0.059 288.3)",
+          "oklch(61% 0.059 288.3)",
+          "oklch(73% 0.059 288.3)",
+          "oklch(85% 0.059 288.3)",
+          "oklch(95% 0.059 288.3)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Filet lavande",
+        "tonalRamp": [
+          "oklch(15% 0.038 292.4)",
+          "oklch(25% 0.038 292.4)",
+          "oklch(37% 0.038 292.4)",
+          "oklch(49% 0.038 292.4)",
+          "oklch(61% 0.038 292.4)",
+          "oklch(73% 0.038 292.4)",
+          "oklch(85% 0.038 292.4)",
+          "oklch(95% 0.038 292.4)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Contour de champ",
+        "tonalRamp": [
+          "oklch(15% 0.069 290.2)",
+          "oklch(25% 0.069 290.2)",
+          "oklch(37% 0.069 290.2)",
+          "oklch(49% 0.069 290.2)",
+          "oklch(61% 0.069 290.2)",
+          "oklch(73% 0.069 290.2)",
+          "oklch(85% 0.069 290.2)",
+          "oklch(95% 0.069 290.2)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Titre principal",
+        "purpose": "Première lecture de la page."
+      },
+      "headline": {
+        "displayName": "Titre de section",
+        "purpose": "Repère principal de chaque surface."
+      },
+      "title": {
+        "displayName": "Titre de ligne",
+        "purpose": "Nom d’un symptôme."
+      },
+      "body": {
+        "displayName": "Texte courant",
+        "purpose": "Descriptions, champs et paragraphes."
+      },
+      "label": {
+        "displayName": "Libellé",
+        "purpose": "Navigation, liens courts et libellés de champs."
+      }
+    },
+    "motion": [
+      {
+        "name": "unfold-duration",
+        "value": "240ms",
+        "purpose": "Apparition de la fiche générée."
+      },
+      {
+        "name": "unfold-ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Fondu et déplacement de 6 px, désactivés avec la préférence de réduction des animations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "titre",
+        "value": "980px"
+      },
+      {
+        "name": "pile",
+        "value": "760px"
+      },
+      {
+        "name": "étroit",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale sur papier blanc.",
+      "html": "<button type=\"button\" class=\"ds-button\">Créer ma fiche <svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M8 5h11v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></button>",
+      "css": ".ds-button{display:inline-flex;justify-content:space-between;align-items:center;gap:18px;min-height:48px;padding:10px 16px;border:1px solid transparent;border-radius:3px;box-sizing:border-box;font:600 1rem/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer}.ds-button:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-button{background:var(--blue,#111184);color:var(--paper,#fff)}.ds-button:hover{background:#2828a6}.ds-button:focus-visible{outline-color:var(--blue,#111184)}.ds-button svg{rotate:90deg}"
+    },
+    {
+      "name": "Bouton à contour",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Action secondaire sur surface claire.",
+      "html": "<a class=\"ds-button\" href=\"#demande\">Préparer une demande <svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M8 5h11v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></a>",
+      "css": ".ds-button{display:inline-flex;justify-content:space-between;align-items:center;gap:18px;min-height:48px;padding:10px 16px;border:1px solid transparent;border-radius:3px;box-sizing:border-box;font:600 1rem/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer}.ds-button:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-button{color:var(--blue,#111184);background:transparent;border-color:var(--blue,#111184)}.ds-button:hover{background:var(--lavender,#eae8fa)}"
+    },
+    {
+      "name": "Bouton blanc",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Action principale sur fond bleu.",
+      "html": "<div class=\"ds-blue-surface\"><a class=\"ds-button\" href=\"#reparations\">Faire réparer <svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M8 5h11v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></a></div>",
+      "css": ".ds-button{display:inline-flex;justify-content:space-between;align-items:center;gap:18px;min-height:48px;padding:10px 16px;border:1px solid transparent;border-radius:3px;box-sizing:border-box;font:600 1rem/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer}.ds-button:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-blue-surface{padding:8px;background:var(--blue,#111184)}.ds-button{color:var(--blue,#111184);background:var(--paper,#fff)}.ds-button:hover{background:var(--soft,#d7d4ff)}.ds-button:focus-visible{outline-color:var(--paper,#fff)}.ds-button svg{rotate:90deg}"
+    },
+    {
+      "name": "Champ de texte",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Libellé visible au-dessus d’un champ blanc.",
+      "html": "<label class=\"ds-label\">Marque et modèle<input class=\"ds-field\" placeholder=\"Ex. iPhone 13\"></label>",
+      "css": ".ds-label{display:block;color:var(--ink,#191638);font:600 1rem/1.5 Barlow,sans-serif}.ds-field{display:block;box-sizing:border-box;width:100%;min-height:47px;margin-top:5px;border:1px solid #827caa;border-radius:3px;padding:9px 10px;background:var(--paper,#fff);color:var(--ink,#191638);font:400 1rem/1.5 Barlow,sans-serif;caret-color:var(--blue,#111184)}.ds-field:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-field::placeholder{color:var(--muted,#514d6c);opacity:1}textarea.ds-field{resize:vertical}"
+    },
+    {
+      "name": "Navigation principale",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Marque et liens d’accès sur fond blanc.",
+      "html": "<div class=\"ds-header\"><a class=\"ds-brand\" href=\"#haut\"><svg aria-hidden=\"true\" width=\"34\" height=\"34\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" rx=\"8\" fill=\"#111184\"/><path d=\"M22 10h12v19H22m-5-10h-3v19h12v-9M22 10v10m-3 10h3m5-7h2\" fill=\"none\" stroke=\"#f8f6ff\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>Reprise Mobile</a><nav class=\"ds-navigation\" aria-label=\"Navigation principale\"><a href=\"#reparations\">Réparations</a><a href=\"#telephones\">Téléphones</a><a href=\"#questions\">FAQ</a></nav></div>",
+      "css": ".ds-header{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;min-height:76px;gap:20px;background:var(--paper,#fff);color:var(--ink,#191638)}.ds-header a{color:inherit;text-decoration:none}.ds-header a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-header .ds-brand{display:inline-flex;align-items:center;gap:9px;color:var(--blue,#111184);white-space:nowrap;font:700 1.75rem/.95 var(--display,\"Barlow Condensed\",\"Arial Narrow\",sans-serif)}.ds-navigation{display:flex;gap:clamp(16px,3vw,44px);font:600 1rem/1.5 Barlow,sans-serif}.ds-navigation a{display:inline-flex;align-items:center;min-height:44px}.ds-navigation a:hover{text-decoration:underline;text-underline-offset:.26em}"
+    },
+    {
+      "name": "Réglette de services",
+      "kind": "nav",
+      "refersTo": "service-navigation",
+      "description": "Accès rapide aux catégories de pannes.",
+      "html": "<nav class=\"ds-services\" aria-label=\"Accès rapide aux réparations\"><a href=\"#ecran\">Écran</a><a href=\"#batterie\">Batterie</a><a href=\"#charge\">Charge</a><a href=\"#diagnostic\">Diagnostic</a></nav>",
+      "css": ".ds-services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));color:var(--blue,#111184);background:var(--lavender,#eae8fa)}.ds-services a{display:flex;box-sizing:border-box;align-items:center;justify-content:center;min-height:68px;padding:8px;border-inline-start:1px solid var(--rule,#c9c5e0);color:inherit;text-decoration:none;font:700 clamp(1.3rem,2.35vw,2rem)/1.1 var(--display,\"Barlow Condensed\",\"Arial Narrow\",sans-serif)}.ds-services a:last-child{border-inline-end:1px solid var(--rule,#c9c5e0)}.ds-services a:hover{background:var(--soft,#d7d4ff)}.ds-services a:focus-visible{outline:2px solid currentColor;outline-offset:4px}@media (max-width:760px){.ds-services{grid-template-columns:1fr 1fr}.ds-services a{min-height:47px}.ds-services a:nth-child(2){border-inline-end:1px solid var(--rule,#c9c5e0)}.ds-services a:nth-child(n+3){border-block-start:1px solid var(--rule,#c9c5e0)}}"
+    },
+    {
+      "name": "Rangée de réparation",
+      "kind": "custom",
+      "refersTo": "repair-row",
+      "description": "Une ligne cliquable décrit le symptôme et mène à la fiche.",
+      "html": "<a class=\"ds-repair\" href=\"#demande\"><span class=\"ds-repair-title\">Écran fissuré</span><span class=\"ds-repair-detail\">Vitre cassée, écran noir ou tactile qui répond mal.</span><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M8 5h11v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></a>",
+      "css": ".ds-repair{display:grid;box-sizing:border-box;grid-template-columns:minmax(0,.3fr) minmax(0,1fr) 18px;align-items:center;gap:12px;min-height:79px;padding:11px 8px;border-block:1px solid var(--rule,#c9c5e0);color:var(--blue,#111184);text-decoration:none}.ds-repair:hover{background:var(--lavender,#eae8fa)}.ds-repair:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-repair-title{font:700 clamp(1.5rem,2.4vw,2.05rem)/1.04 var(--display,\"Barlow Condensed\",\"Arial Narrow\",sans-serif)}.ds-repair-detail{color:var(--muted,#514d6c);font:400 1rem/1.5 Barlow,sans-serif}@media (max-width:760px){.ds-repair{grid-template-columns:1fr 18px;gap:3px 8px}.ds-repair-detail{grid-column:1;grid-row:2}.ds-repair svg{grid-column:2;grid-row:1/span 2}}"
+    },
+    {
+      "name": "Fiche d’atelier",
+      "kind": "card",
+      "refersTo": "workshop-sheet",
+      "description": "Surface blanche sur l’aplat bleu, avec une légende et des champs alignés.",
+      "html": "<div class=\"ds-sheet-surround\"><div class=\"ds-sheet\"><fieldset class=\"ds-sheet-fieldset\"><legend class=\"ds-sheet-legend\">Fiche d’atelier</legend><label>Marque et modèle<input class=\"ds-field\" placeholder=\"Ex. iPhone 13\"></label><label>Que se passe-t-il ? <span class=\"ds-optional\">(facultatif)</span><textarea class=\"ds-field\" rows=\"3\" placeholder=\"Ex. L’écran ne répond plus depuis une chute.\"></textarea></label><button class=\"ds-button\" type=\"button\">Créer ma fiche <svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M8 5h11v11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></button></fieldset></div></div>",
+      "css": ".ds-sheet-surround{padding:20px;background:var(--blue,#111184)}.ds-sheet{background:var(--paper,#fff);color:var(--ink,#191638);padding:clamp(19px,4vw,42px);font:600 1rem/1.5 Barlow,sans-serif}.ds-sheet-fieldset{display:grid;gap:18px;margin:0;padding:0;min-width:0;border:0}.ds-sheet-legend{box-sizing:border-box;width:100%;margin-bottom:20px;padding:0 0 13px;border-bottom:1px solid var(--rule,#c9c5e0);color:var(--blue,#111184);font:700 1.85rem/1 var(--display,\"Barlow Condensed\",\"Arial Narrow\",sans-serif)}.ds-optional{font-weight:400;color:var(--muted,#514d6c)}.ds-field{display:block;box-sizing:border-box;width:100%;min-height:47px;margin-top:5px;border:1px solid #827caa;border-radius:3px;padding:9px 10px;background:var(--paper,#fff);color:var(--ink,#191638);font:400 1rem/1.5 Barlow,sans-serif;caret-color:var(--blue,#111184)}.ds-field:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-field::placeholder{color:var(--muted,#514d6c);opacity:1}textarea.ds-field{resize:vertical}.ds-button{display:inline-flex;justify-content:space-between;align-items:center;gap:18px;min-height:48px;padding:10px 16px;border:1px solid transparent;border-radius:3px;box-sizing:border-box;font:600 1rem/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer}.ds-button:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-button{justify-self:start;background:var(--blue,#111184);color:var(--paper,#fff)}.ds-button:hover{background:#2828a6}.ds-button:focus-visible{outline-color:var(--blue,#111184)}.ds-button svg{rotate:90deg}"
+    },
+    {
+      "name": "Accordéon de FAQ",
+      "kind": "custom",
+      "refersTo": "faq-row",
+      "description": "Question repliable avec chevron d’état.",
+      "html": "<details class=\"ds-faq\"><summary>Comment connaître le prix d’une réparation ?</summary><p>Le prix dépend du modèle et de la panne.</p></details>",
+      "css": ".ds-faq{border-block:1px solid var(--rule,#c9c5e0)}.ds-faq summary{display:flex;justify-content:space-between;align-items:center;box-sizing:border-box;gap:12px;min-height:59px;padding-block:10px;color:var(--blue,#111184);font:600 1.1rem/1.5 Barlow,sans-serif;list-style:none;cursor:pointer}.ds-faq summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:\"\";width:9px;height:9px;margin-inline:5px;flex:0 0 9px;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg;box-sizing:border-box}.ds-faq[open] summary::after{rotate:225deg}.ds-faq p{margin:0;color:var(--muted,#514d6c);max-width:65ch;padding:0 20px 17px 0;font:400 1rem/1.5 Barlow,sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Atelier ouvert",
+    "overview": "La vitrine emprunte sa structure au bon d’atelier. Les grands titres condensés donnent les repères, puis les filets guident la lecture des symptômes, des gammes et de la fiche. Les gros plans montrent les appareils et les gestes de réparation.\n\nLes aplats bleu profond, blanc et lavande marquent les changements de section. Les lignes restent serrées à l’intérieur des listes et les sections sont largement espacées.",
+    "keyCharacteristics": [
+      "Titres condensés et texte courant aéré.",
+      "Aplats bleu profond, blanc et lavande.",
+      "Filets fins, rangées cliquables et fiche d’atelier blanche."
+    ],
+    "rules": [
+      {
+        "name": "The Bleu et papier Rule",
+        "body": "Poser les titres blancs et le texte d’accompagnement lavande sur les grandes surfaces bleues.",
+        "section": "colors"
+      },
+      {
+        "name": "The Titres condensés Rule",
+        "body": "Réserver la graisse 700 condensée aux titres et aux courts repères de lecture. Composer les explications en Barlow courant.",
+        "section": "typography"
+      },
+      {
+        "name": "The Aplats Rule",
+        "body": "Séparer les surfaces avec le contraste et les listes avec des filets d’un pixel.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do Aligner titres, images et séparateurs sur les mêmes marges de page.",
+      "Do Identifier les photographies d’illustration dans leur légende."
+    ],
+    "donts": [
+      "Don't Ajouter des ombres aux aplats ou aux rangées.",
+      "Don't Arrondir les cadres des photographies ou de la fiche d’atelier."
+    ]
+  }
+}
