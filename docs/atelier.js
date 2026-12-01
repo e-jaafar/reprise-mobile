@@ -58,7 +58,7 @@ form.addEventListener("submit", event => {
   }
 
   summary.value = [
-    "REPRISE MOBILE · FICHE D’ATELIER",
+    "REPRISE MOBILE · FICHE DE DÉMONSTRATION",
     `Demande : ${type.value}`,
     `${shopping ? "Gamme" : "Intervention"} : ${subject.value}`,
     modelName && `Appareil : ${modelName}`,
