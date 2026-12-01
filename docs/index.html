@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Réparation de smartphones et découverte de téléphones d’occasion. Identifiez la panne et préparez votre demande d’atelier.">
+  <meta name="theme-color" content="#111184">
+  <title>Reprise Mobile — Réparation et vente de téléphones</title>
+  <link rel="icon" href="assets/marque.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="atelier.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="haut">
+    <div class="wrap header-inner">
+      <a class="brand" href="#haut"><img src="assets/marque.svg" alt="" width="34" height="34"><span>Reprise<span class="brand-second"> Mobile</span></span></a>
+      <nav aria-label="Navigation principale">
+        <a href="#reparations">Réparations</a>
+        <a href="#telephones">Téléphones</a>
+        <a href="#questions">FAQ</a>
+      </nav>
+      <a class="button button-outline header-action" href="#demande">Préparer une demande <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="titre">La panne n’est pas<br> la fin du téléphone.</h1>
+          <p>Écran cassé, batterie fatiguée ou envie de changer&nbsp;? Réparation de smartphones et téléphones d’occasion.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#reparations">Faire réparer <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#telephones">Voir les téléphones <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="hero-image">
+          <img src="assets/atelier.webp" alt="Un smartphone ouvert sur un établi bleu, avec un tournevis de précision." width="1200" height="800" fetchpriority="high">
+          <figcaption>Illustration · Réparation d’un smartphone</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <nav class="service-strip" aria-label="Accès rapide aux réparations">
+      <ul class="wrap">
+        <li><a href="#ecran">Écran <span aria-hidden="true">↘</span></a></li>
+        <li><a href="#batterie">Batterie <span aria-hidden="true">↘</span></a></li>
+        <li><a href="#charge">Connecteur de charge <span aria-hidden="true">↘</span></a></li>
+        <li><a href="#diagnostic">Diagnostic <span aria-hidden="true">↘</span></a></li>
+      </ul>
+    </nav>
+
+    <section class="wrap section repair-section" id="reparations" aria-labelledby="titre-reparations">
+      <div class="section-intro">
+        <h2 id="titre-reparations">Qu’est-ce qui ne<br> marche plus&nbsp;?</h2>
+        <p>Choisissez le symptôme le plus proche. Votre sélection sera reportée dans la fiche d’atelier.</p>
+      </div>
+      <ul class="repair-list">
+        <li id="ecran"><a href="#demande" data-repair="Écran"><span class="repair-label">Écran fissuré</span><span class="repair-detail">Vitre cassée, écran noir ou tactile qui répond mal.</span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+        <li id="batterie"><a href="#demande" data-repair="Batterie"><span class="repair-label">Batterie fatiguée</span><span class="repair-detail">Autonomie en baisse ou téléphone qui s’éteint tout seul.</span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+        <li id="charge"><a href="#demande" data-repair="Connecteur de charge"><span class="repair-label">Charge capricieuse</span><span class="repair-detail">Câble qui bouge ou téléphone qui ne charge plus.</span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+        <li id="diagnostic"><a href="#demande" data-repair="Diagnostic"><span class="repair-label">Autre panne</span><span class="repair-detail">Caméra, son ou origine de la panne inconnue.</span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+
+    <section class="stock section" id="telephones" aria-labelledby="titre-telephones">
+      <div class="wrap stock-grid">
+        <figure class="stock-image">
+          <img src="assets/telephones.webp" alt="Trois smartphones photographiés de dos, en graphite, lavande et argent." width="1050" height="700" loading="lazy" decoding="async">
+          <figcaption>Photo d’illustration</figcaption>
+        </figure>
+        <div class="stock-copy">
+          <h2 id="titre-telephones">Votre prochain téléphone.</h2>
+          <p>Occasion ou reconditionné, selon les arrivages. Indiquez la gamme et le modèle qui vous intéressent pour préparer votre demande de disponibilité.</p>
+          <ul class="stock-list">
+            <li><a href="#demande" data-shopping="Apple iPhone">Apple iPhone <span aria-hidden="true">↗</span></a></li>
+            <li><a href="#demande" data-shopping="Samsung Galaxy">Samsung Galaxy <span aria-hidden="true">↗</span></a></li>
+            <li><a href="#demande" data-shopping="Autre smartphone Android">Autres smartphones Android <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section request" id="demande" aria-labelledby="titre-demande">
+      <div class="wrap request-grid">
+        <div class="section-intro">
+          <h2 id="titre-demande">Préparez votre demande.</h2>
+          <p>Rassemblez les informations à communiquer à l’atelier. Vous pourrez télécharger votre fiche ou la copier.</p>
+        </div>
+
+        <form id="fiche" class="request-form">
+          <fieldset>
+            <legend>Fiche d’atelier</legend>
+            <div class="form-pair">
+              <label>Motif de la demande
+                <select id="type" name="type">
+                  <option value="Réparation">Réparation</option>
+                  <option value="Disponibilité">Disponibilité d’un téléphone</option>
+                </select>
+              </label>
+              <label><span id="sujet-label">Intervention</span>
+                <select id="sujet" name="sujet" required>
+                  <option value="">Choisir</option>
+                  <option>Écran</option>
+                  <option>Batterie</option>
+                  <option>Connecteur de charge</option>
+                  <option>Diagnostic</option>
+                </select>
+              </label>
+            </div>
+            <label>Marque et modèle <span id="modele-facultatif" class="optional" hidden>(facultatif)</span>
+              <input id="modele" name="modele" type="text" maxlength="100" placeholder="Ex. iPhone 13" required>
+            </label>
+            <label><span id="detail-label">Que se passe-t-il&nbsp;?</span> <span class="optional">(facultatif)</span>
+              <textarea id="detail" name="detail" rows="3" maxlength="600" placeholder="Ex. L’écran ne répond plus depuis une chute."></textarea>
+            </label>
+            <button type="submit" class="button button-primary" disabled>Créer ma fiche <span aria-hidden="true">↘</span></button>
+            <noscript><p>Activez JavaScript pour générer la fiche sur cet appareil.</p></noscript>
+          </fieldset>
+          <section class="request-result" id="resultat" aria-labelledby="resultat-titre" hidden>
+            <h3 id="resultat-titre" tabindex="-1">Votre fiche est prête</h3>
+            <textarea id="resume" aria-label="Texte de la fiche" rows="6" readonly></textarea>
+            <div class="result-actions">
+              <a class="button button-primary" id="telecharger">Télécharger</a>
+              <button type="button" class="button button-outline" id="copier">Copier</button>
+            </div>
+            <p class="form-status" role="status" id="statut"></p>
+          </section>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrap section faq" id="questions" aria-labelledby="titre-questions">
+      <h2 id="titre-questions">Questions fréquentes.</h2>
+      <div class="faq-list">
+        <details><summary>Comment connaître le prix d’une réparation&nbsp;?</summary><p>Le prix dépend du modèle et de la panne. Préparez une fiche avec ces deux informations pour demander un devis à l’atelier.</p></details>
+        <details><summary>Où trouver le modèle de mon téléphone&nbsp;?</summary><p>Sur iPhone, ouvrez Réglages, puis Général et Informations. Sur Android, cherchez «&nbsp;À propos du téléphone&nbsp;» dans les paramètres. Si l’écran est inutilisable, regardez la boîte ou la facture.</p></details>
+        <details><summary>Que faire avant de déposer mon téléphone&nbsp;?</summary><p>Si l’appareil fonctionne encore, sauvegardez vos données. Pensez à préciser les symptômes et les circonstances de la panne à l’atelier.</p></details>
+        <details><summary>Comment vérifier si un téléphone est disponible&nbsp;?</summary><p>Choisissez une gamme dans la section Téléphones et ajoutez le modèle recherché à la fiche. L’atelier pourra vous renseigner sur le stock, l’état de l’appareil et le prix.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="#haut"><img src="assets/marque.svg" alt="" width="34" height="34"><span>Reprise Mobile</span></a><p>Vitrine de démonstration · Réparation et vente de téléphones</p></div>
+      <a class="text-link" href="#haut">Retour en haut <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
